@@ -1,0 +1,8 @@
+#Pide al usuario su edad.
+#Verifica si es mayor de edad (18 o más).
+#Imprime True o False.
+
+edad= int(input("Ingresa tu edad: "))
+mayor_edad = edad>=18
+
+print(mayor_edad)

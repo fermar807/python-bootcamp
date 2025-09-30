@@ -1,0 +1,8 @@
+#Pide al usuario dos números.
+#Convierte a enteros.
+#Muestra la suma
+
+numero1 = int(input("Ingresa un número:" ))
+numero2 = int(input("Ingresa otro número:" ))
+
+print(f"La suma es: {numero1+numero2}")
